@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#0c0e13"/>
+      <stop offset="60%" stop-color="#08090c"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6cd8f0"/>
+      <stop offset="100%" stop-color="#38b4d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g transform="translate(120,200)">
+    <text x="0" y="120" font-family="Georgia, 'Times New Roman', serif" font-size="180" font-weight="800" fill="#eceadf" letter-spacing="-6">tempo<tspan fill="url(#accent)">.</tspan></text>
+    <text x="6" y="200" font-family="ui-monospace, monospace" font-size="34" fill="#727888" letter-spacing="2">minimalist typing speed test</text>
+    <g transform="translate(6,260)" font-family="ui-monospace, monospace" font-size="22" fill="#41454f" letter-spacing="1">
+      <text x="0" y="0">wpm  ·  accuracy  ·  multiplayer races  ·  leaderboards</text>
+    </g>
+  </g>
+  <g transform="translate(120,500)" font-family="ui-monospace, monospace" font-size="20" fill="#6cd8f0" letter-spacing="3">
+    <text>TEMPOGAMES.NET</text>
+  </g>
+</svg>

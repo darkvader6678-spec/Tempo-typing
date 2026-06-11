@@ -1,0 +1,53 @@
+tempo — Proprietary Software License
+Copyright (c) 2026 PrecisionWorkz. All rights reserved.
+
+This source code is published for transparency and review only. No license
+is granted to copy, modify, distribute, host, deploy, sublicense, sell, or
+publish this software, or any portion of it, in any form, by any party
+other than the copyright holder.
+
+You may NOT, without prior written permission from the copyright holder:
+
+  1. Run, host, deploy, or otherwise make available a service, website, or
+     application that is derived from, copies, or substantially reproduces
+     this software or its functionality.
+  2. Sell, sublicense, lease, rent, redistribute, or otherwise transfer
+     copies of this software, in original or modified form, to any third
+     party.
+  3. Publish, mirror, fork-for-redistribution, or republish this software
+     (including on package registries, in tutorials, or as part of a
+     training dataset for machine-learning models) in any form.
+  4. Create or distribute derivative works that compete with or replace
+     this software, the live tempo service, or any service operated by
+     the copyright holder.
+  5. Strip or alter the copyright notice, this license, or attribution
+     information.
+
+You MAY:
+
+  - Read, review, and study the source code for personal, non-commercial
+     educational purposes.
+  - Submit security reports and bug reports to the copyright holder
+     through the channels documented in SECURITY.md.
+  - Fork the repository on the hosting platform for the limited purpose
+     of preparing a pull request to the copyright holder's repository;
+     such forks must remain non-public and must not be deployed or
+     redistributed.
+
+Requests for written permission must be made via the contact channel
+listed at https://tempogames.net/about#contact and must specifically
+identify the intended use.
+
+UNAUTHORIZED COPYING, HOSTING, DEPLOYMENT, REDISTRIBUTION, OR DERIVATIVE
+USE OF THIS SOFTWARE IS A VIOLATION OF THIS LICENSE AND OF UNITED STATES
+AND INTERNATIONAL COPYRIGHT LAW. THE COPYRIGHT HOLDER WILL PURSUE
+ENFORCEMENT, INCLUDING CIVIL ACTION FOR INJUNCTIVE RELIEF, ACTUAL AND
+STATUTORY DAMAGES, ATTORNEYS' FEES, AND ANY OTHER REMEDIES AVAILABLE AT
+LAW OR IN EQUITY.
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.

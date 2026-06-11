@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>about — tempo</title>
+<meta name="description" content="About tempo — a minimalist typing speed test built by precisionworkz. Learn what tempo tracks, how races work, and the team behind it.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://tempogames.net/about">
+<meta property="og:type" content="website">
+<meta property="og:title" content="about — tempo">
+<meta property="og:description" content="About tempo — a minimalist typing speed test built by precisionworkz.">
+<meta property="og:url" content="https://tempogames.net/about">
+<meta property="og:image" content="https://tempogames.net/og.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2308090c'/%3E%3Ctext x='5' y='24' font-family='serif' font-size='20' font-weight='bold' fill='%236cd8f0'%3Et.%3C/text%3E%3C/svg%3E">
+<script type="module">
+import { initBotId } from '/botid-client.mjs';
+initBotId({ protect: [{ path: '/api/bugreport', method: 'POST' }] });
+</script>
+<style>
+:root{--bg:#08090c;--bg2:#0c0e13;--panel:rgba(255,255,255,.04);--panel-hi:rgba(255,255,255,.08);--panel-line:rgba(255,255,255,.075);--text:#eceadf;--sub:#41454f;--sub2:#727888;--accent:#6cd8f0;--accent-rgb:108,216,240;--accent-soft:rgba(108,216,240,.16);--error:#e8615c;--mono:"JetBrains Mono",ui-monospace,monospace;--disp:"Bricolage Grotesque",sans-serif;--ease:cubic-bezier(.22,.61,.36,1);}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%}
+body{background:radial-gradient(130% 120% at 50% -10%,var(--bg2),var(--bg) 60%);color:var(--text);font-family:var(--mono);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.page{max-width:860px;margin:0 auto;padding:32px 24px 80px}
+.page-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:64px;padding-bottom:24px;border-bottom:1px solid var(--panel-line)}
+.logo{font-family:var(--disp);font-weight:800;font-size:24px;letter-spacing:-.025em;display:flex;align-items:baseline;gap:1px;color:var(--text);text-decoration:none}
+.logo .dot{color:var(--accent)}
+.back-link{font-size:12px;color:var(--sub2);display:inline-flex;align-items:center;gap:5px;padding:6px 14px;border-radius:10px;border:1px solid var(--panel-line);background:var(--panel);transition:.2s}
+.back-link:hover{color:var(--text);background:var(--panel-hi);text-decoration:none}
+.section{margin-bottom:56px}
+.section-tag{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--sub2);margin-bottom:8px;font-weight:500}
+.section-title{font-family:var(--disp);font-weight:700;font-size:28px;letter-spacing:-.02em;color:var(--text);margin-bottom:10px;line-height:1.2}
+.section-desc{font-size:13px;color:var(--sub2);line-height:1.85;max-width:620px;margin-bottom:0}
+.section-desc+.section-desc{margin-top:10px}
+.divider{border:none;border-top:1px solid var(--panel-line);margin:52px 0}
+/* supporters */
+.supporter-grid{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;background:var(--panel);border:1px solid var(--panel-line);border-radius:20px;font-size:12.5px;color:var(--sub2);transition:.18s}
+.chip-ic{color:var(--accent);font-size:12px;flex-shrink:0}
+.chip.top{color:var(--text);border-color:rgba(255,215,0,.35);background:rgba(255,215,0,.05)}
+.chip.top .chip-ic{color:#ffd700}
+.empty-msg{font-size:12px;color:var(--sub);font-style:italic;margin-top:16px}
+/* skeleton shimmer */
+@keyframes sk{0%,100%{opacity:.3}50%{opacity:.6}}
+.sk{display:inline-block;height:32px;border-radius:20px;background:var(--panel);animation:sk 1.5s ease infinite}
+/* donate card */
+.donate-card{background:var(--panel);border:1px solid var(--panel-line);border-radius:16px;padding:28px 26px;max-width:520px;margin-top:20px}
+.donate-card p{font-size:13px;color:var(--sub2);line-height:1.8;margin-bottom:18px}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:10px 20px;border-radius:11px;border:1px solid var(--panel-line);background:var(--panel);color:var(--text);font-family:var(--mono);font-size:13px;cursor:pointer;transition:.22s;text-decoration:none;font-weight:500}
+.btn:hover{background:var(--panel-hi);text-decoration:none;transform:translateY(-1px)}
+.btn.primary{border-color:var(--accent);color:var(--accent)}
+.btn.primary:hover{background:var(--accent-soft)}
+.btn:disabled,.btn.disabled{opacity:.45;cursor:not-allowed;pointer-events:none;transform:none}
+/* bug report form */
+.bug-form{display:flex;flex-direction:column;gap:14px;max-width:640px;margin-top:20px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field-label{font-size:11.5px;color:var(--sub2);letter-spacing:.04em;font-weight:500;text-transform:uppercase}
+.field-input,.field-textarea,.field-select{background:rgba(255,255,255,.03);border:1px solid var(--panel-line);border-radius:11px;color:var(--text);font-family:var(--mono);font-size:13px;padding:11px 14px;width:100%;outline:none;transition:border-color .2s var(--ease)}
+.field-select{cursor:pointer;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23727888' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
+.field-select option,.field-select optgroup{background:#0c0e13;color:#eceadf}
+.field-input:focus,.field-textarea:focus,.field-select:focus{border-color:rgba(var(--accent-rgb),.5)}
+.field-textarea{resize:vertical;min-height:100px;line-height:1.65}
+.field-note{font-size:11px;color:var(--sub);margin-top:-3px}
+.form-status{font-size:12px;padding:10px 15px;border-radius:9px;display:none;margin-top:2px}
+.form-status.ok{display:block;color:var(--accent);background:rgba(var(--accent-rgb),.07);border:1px solid rgba(var(--accent-rgb),.2)}
+.form-status.err{display:block;color:var(--error);background:rgba(232,97,92,.07);border:1px solid rgba(232,97,92,.2)}
+.bug-check-row{display:flex;align-items:flex-start;gap:9px;font-size:12.5px;color:var(--text);cursor:pointer;line-height:1.5}
+.bug-check-row input{margin-top:2px;flex-shrink:0;cursor:pointer}
+.dbg-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.form-box{font-size:12px;color:var(--sub2);background:rgba(255,255,255,.03);padding:10px 14px;border-radius:9px;border:1px solid rgba(255,255,255,.07);line-height:1.65}
+.form-box.warn{background:rgba(232,97,92,.06);border-color:rgba(232,97,92,.18);color:var(--sub2)}
+/* contact */
+.contact-list{display:flex;flex-direction:column;gap:12px;margin-top:20px}
+.contact-item{display:flex;align-items:center;gap:14px}
+.contact-icon{width:34px;height:34px;border-radius:10px;background:var(--panel);border:1px solid var(--panel-line);display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0}
+.contact-meta{display:flex;flex-direction:column;gap:2px}
+.contact-lbl{font-size:11px;color:var(--sub2);letter-spacing:.04em}
+.contact-val{font-size:13px;color:var(--text)}
+/* page footer */
+.page-footer{margin-top:80px;padding-top:22px;border-top:1px solid var(--panel-line);display:flex;align-items:center;gap:14px;font-size:11px;color:var(--sub);flex-wrap:wrap}
+.page-footer a{color:var(--sub2)}
+.page-footer a:hover{color:var(--text);text-decoration:none}
+.f-sep{opacity:.35}
+/* aurora bg blob */
+.aurora-blob{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.08;overflow:hidden}
+.aurora-blob::before{content:"";position:absolute;width:60vw;height:60vw;border-radius:50%;background:radial-gradient(circle,rgba(108,216,240,.9),transparent 70%);top:-20%;left:-10%;filter:blur(60px)}
+.aurora-blob::after{content:"";position:absolute;width:50vw;height:50vw;border-radius:50%;background:radial-gradient(circle,rgba(108,216,240,.6),transparent 70%);bottom:-10%;right:-10%;filter:blur(60px)}
+</style>
+</head>
+<body>
+<div class="aurora-blob"></div>
+<div class="page">
+  <header class="page-header">
+    <a href="/" class="logo">tempo<span class="dot">.</span></a>
+    <a href="/" class="back-link">← back to typing</a>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="section">
+    <div class="section-tag">about</div>
+    <h1 class="section-title">a typing test that feels good</h1>
+    <p class="section-desc">tempo is a minimalist typing speed test focused on a clean, distraction-free experience. races, leaderboards, badges, themes, and a typing tutor — all built to make you a faster typist.</p>
+    <p class="section-desc" style="margin-top:10px">managed &amp; developed by <a href="https://precisionworkz.net" target="_blank" rel="noopener noreferrer">precisionworkz.net</a></p>
+  </section>
+
+  <hr class="divider">
+
+  <!-- SUPPORTERS -->
+  <section class="section">
+    <div class="section-tag">supporters ★</div>
+    <h2 class="section-title">people who keep tempo running</h2>
+    <p class="section-desc">these members support tempo through their premium subscription. every subscription directly funds hosting, development, and new features. thank you.</p>
+    <div class="supporter-grid" id="supporterGrid">
+      <span class="sk" style="width:88px"></span>
+      <span class="sk" style="width:72px"></span>
+      <span class="sk" style="width:104px"></span>
+      <span class="sk" style="width:80px"></span>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- TOP SUPPORTERS -->
+  <section class="section">
+    <div class="section-tag">top supporters ✦</div>
+    <h2 class="section-title">our most generous donors</h2>
+    <p class="section-desc">these exceptional contributors went above and beyond with a direct donation. their generosity is what makes it possible to keep tempo free for everyone.</p>
+    <div class="supporter-grid" id="topSupporterGrid">
+      <span class="sk" style="width:88px"></span>
+      <span class="sk" style="width:72px"></span>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- DONATE -->
+  <section class="section">
+    <div class="section-tag">donate</div>
+    <h2 class="section-title">support tempo's development</h2>
+    <div class="donate-card">
+      <p>tempo is free and always will be. if you'd like to support future development with a one-time donation, it's greatly appreciated. top donors are featured on this page and receive a special ❤️ supporter badge on their profile.</p>
+      <div class="btn-row">
+        <span class="btn primary disabled">❤️ donate — coming soon</span>
+        <a href="/" class="btn">★ get premium</a>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- BUG REPORT -->
+  <section class="section">
+    <div class="section-tag">bug report 🐛</div>
+    <h2 class="section-title">found something broken?</h2>
+    <p class="section-desc">reports go straight to us for review. the more detail you include — what you were doing, what broke, your browser and device — the faster it gets fixed.</p>
+    <form class="bug-form" id="bugForm" novalidate>
+      <div class="field">
+        <label class="field-label" for="bugType">report type</label>
+        <select class="field-select" id="bugType">
+          <option value="bug">🐛 bug report</option>
+          <option value="security">🔒 security report</option>
+          <option value="feature">💡 feature request</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="field-label" for="bugTitle">title <span style="color:var(--error)">*</span></label>
+        <input class="field-input" type="text" id="bugTitle" placeholder="brief summary" maxlength="120" autocomplete="off" spellcheck="false">
+      </div>
+      <!-- BUG SECTION -->
+      <div id="bugSecBug">
+        <div class="form-box" style="margin-bottom:12px">clear your cache before reporting — many issues are already fixed in the latest version. <a href="https://www.pcmag.com/how-to/how-to-clear-your-cache-on-any-browser" target="_blank" rel="noopener" style="color:var(--accent)">how to clear cache →</a></div>
+        <label class="bug-check-row" style="margin-bottom:10px"><input type="checkbox" id="bugCacheCleared"> i have cleared my cache before reporting</label>
+        <label class="bug-check-row" style="margin-bottom:16px"><input type="checkbox" id="bugSearched"> i have searched existing reports and confirmed this hasn't been reported already</label>
+        <div class="field" style="margin-bottom:12px">
+          <div class="field-label">basic debugging</div>
+          <div class="field-note" style="margin-bottom:8px">check when the issue occurs — this speeds up diagnosis</div>
+          <div class="dbg-grid">
+            <div class="field"><label class="field-label" for="dbg0">logged in?</label><select class="field-select" id="dbg0"><option value="">—</option><option value="yes">yes</option><option value="no">no</option><option value="na">N/A</option></select></div>
+            <div class="field"><label class="field-label" for="dbg1">logged out?</label><select class="field-select" id="dbg1"><option value="">—</option><option value="yes">yes</option><option value="no">no</option><option value="na">N/A</option></select></div>
+            <div class="field"><label class="field-label" for="dbg2">incognito + logged in?</label><select class="field-select" id="dbg2"><option value="">—</option><option value="yes">yes</option><option value="no">no</option><option value="na">N/A</option></select></div>
+            <div class="field"><label class="field-label" for="dbg3">incognito + logged out?</label><select class="field-select" id="dbg3"><option value="">—</option><option value="yes">yes</option><option value="no">no</option><option value="na">N/A</option></select></div>
+          </div>
+        </div>
+        <div class="field" style="margin-bottom:12px">
+          <label class="field-label" for="bugCurrent">current behavior <span style="color:var(--error)">*</span></label>
+          <textarea class="field-textarea" id="bugCurrent" placeholder="what is happening?"></textarea>
+        </div>
+        <div class="field" style="margin-bottom:12px">
+          <label class="field-label" for="bugExpected">expected behavior <span style="color:var(--error)">*</span></label>
+          <textarea class="field-textarea" id="bugExpected" placeholder="what should happen instead?"></textarea>
+        </div>
+        <div class="field" style="margin-bottom:12px">
+          <label class="field-label" for="bugSteps">steps to reproduce <span style="color:var(--error)">*</span></label>
+          <textarea class="field-textarea" id="bugSteps" placeholder="1. Go to...&#10;2. Click on...&#10;3. See error"></textarea>
+        </div>
+        <div class="field" style="margin-bottom:12px">
+          <label class="field-label" for="bugEnv">environment <span style="font-size:10px;opacity:.6">(auto-filled)</span></label>
+          <textarea class="field-textarea" id="bugEnv" style="min-height:60px;opacity:.7" readonly></textarea>
+        </div>
+        <div class="field">
+          <label class="field-label" for="bugMisc">anything else?</label>
+          <textarea class="field-textarea" id="bugMisc" placeholder="links, screenshots, extra context…"></textarea>
+        </div>
+      </div>
+      <!-- SECURITY SECTION -->
+      <div id="bugSecSec" style="display:none">
+        <div class="form-box warn" style="margin-bottom:14px">security reports are handled confidentially. please do not publicly disclose the issue before we've had a chance to address it.</div>
+        <div class="field" style="margin-bottom:12px">
+          <label class="field-label" for="bugSecDesc">vulnerability description <span style="color:var(--error)">*</span></label>
+          <textarea class="field-textarea" id="bugSecDesc" placeholder="describe the vulnerability you found"></textarea>
+        </div>
+        <div class="field" style="margin-bottom:12px">
+          <label class="field-label" for="bugSecSteps">steps to reproduce</label>
+          <textarea class="field-textarea" id="bugSecSteps" placeholder="how to reproduce this issue"></textarea>
+        </div>
+        <div class="field">
+          <label class="field-label" for="bugSecImpact">potential impact</label>
+          <textarea class="field-textarea" id="bugSecImpact" placeholder="what could an attacker do with this?"></textarea>
+        </div>
+      </div>
+      <!-- FEATURE SECTION -->
+      <div id="bugSecFeat" style="display:none">
+        <div class="field" style="margin-bottom:12px">
+          <label class="field-label" for="bugFeatDesc">feature description <span style="color:var(--error)">*</span></label>
+          <textarea class="field-textarea" id="bugFeatDesc" placeholder="describe the feature you'd like to see"></textarea>
+        </div>
+        <div class="field">
+          <label class="field-label" for="bugUseCase">use case</label>
+          <textarea class="field-textarea" id="bugUseCase" placeholder="how would this improve your experience?"></textarea>
+        </div>
+      </div>
+      <div>
+        <button class="btn primary" type="submit" id="bugSubmit">submit report →</button>
+        <div class="form-status" id="bugStatus"></div>
+      </div>
+    </form>
+  </section>
+
+  <hr class="divider">
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="section-tag">contact</div>
+    <h2 class="section-title">get in touch</h2>
+    <p class="section-desc">questions, feedback, partnership inquiries — reach out anytime. we try to reply within a couple of days.</p>
+    <div class="contact-list">
+      <div class="contact-item">
+        <div class="contact-icon">✉</div>
+        <div class="contact-meta">
+          <span class="contact-lbl">email</span>
+          <span class="contact-val" id="contactEmailSlot">
+            <button type="button" id="viewEmailBtn" class="btn primary" style="padding:6px 14px;font-size:12px">view email</button>
+            <span id="contactEmailMsg" style="display:none;font-size:11px;color:var(--sub2);margin-left:6px"></span>
+          </span>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">🌐</div>
+        <div class="contact-meta">
+          <span class="contact-lbl">website</span>
+          <a href="https://precisionworkz.net" target="_blank" rel="noopener noreferrer" class="contact-val">precisionworkz.net</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="page-footer">
+    <span>© 2025 tempo</span>
+    <span class="f-sep">·</span>
+    <a href="/privacy">privacy policy</a>
+    <span class="f-sep">·</span>
+    <a href="/tos">terms of service</a>
+    <span class="f-sep">·</span>
+    <a href="/">typing test</a>
+    <span class="f-sep">·</span>
+    <a href="https://precisionworkz.net" target="_blank" rel="noopener noreferrer">precisionworkz.net</a>
+  </footer>
+</div>
+
+<script>
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+// Auto-fill environment info
+(function(){
+  const ua=navigator.userAgent;
+  const bn=/Edg\//.test(ua)?'Edge':/OPR\//.test(ua)?'Opera':/Chrome\//.test(ua)?'Chrome':/Firefox\//.test(ua)?'Firefox':(/Safari\//.test(ua)&&!/Chrome/.test(ua))?'Safari':'Unknown';
+  const bvm=ua.match(bn==='Edge'?/Edg\/([\d.]+)/:bn==='Firefox'?/Firefox\/([\d.]+)/:bn==='Chrome'?/Chrome\/([\d.]+)/:bn==='Opera'?/OPR\/([\d.]+)/:/Version\/([\d.]+)/);
+  const bv=bvm?bvm[1]:'';
+  const os=/Windows/.test(ua)?'Windows':/Mac/.test(ua)?'macOS':/Linux/.test(ua)?'Linux':/Android/.test(ua)?'Android':/iPhone|iPad/.test(ua)?'iOS':'Unknown';
+  const envEl=document.getElementById('bugEnv');
+  if(envEl)envEl.value='OS: '+os+'\nBrowser: '+bn+(bv?' '+bv:'');
+  window._bugBrowser=bn+(bv?' '+bv:'');
+})();
+
+// Type switcher
+document.getElementById('bugType').addEventListener('change',function(){
+  const t=this.value;
+  document.getElementById('bugSecBug').style.display=t==='bug'?'':'none';
+  document.getElementById('bugSecSec').style.display=t==='security'?'':'none';
+  document.getElementById('bugSecFeat').style.display=t==='feature'?'':'none';
+});
+
+async function loadSupporters(){
+  const el=document.getElementById('supporterGrid');
+  try{
+    const r=await fetch('/api/premium?supporters=1');
+    const d=r.ok?await r.json():{};
+    const items=(d.supporters||[]).filter(Boolean);
+    if(!items.length){el.innerHTML='<span class="empty-msg">no supporters yet — <a href="/">get premium</a> to be the first!</span>';return;}
+    el.innerHTML=items.map(n=>`<span class="chip"><span class="chip-ic">★</span>${esc(typeof n==='object'?n.name||'':n)}</span>`).join('');
+  }catch(e){el.innerHTML='<span class="empty-msg">could not load supporters</span>';}
+}
+
+async function loadTopSupporters(){
+  const el=document.getElementById('topSupporterGrid');
+  try{
+    const r=await fetch('/api/premium?donors=1');
+    const d=r.ok?await r.json():{};
+    const donors=(d.donors||[]).filter(Boolean);
+    if(!donors.length){el.innerHTML='<span class="empty-msg">no top donors yet — <a href="/">donate</a> to be featured here!</span>';return;}
+    el.innerHTML=donors.map(n=>`<span class="chip top"><span class="chip-ic">❤️</span>${esc(typeof n==='object'?n.name||'':n)}</span>`).join('');
+  }catch(e){el.innerHTML='<span class="empty-msg">could not load</span>';}
+}
+
+document.getElementById('bugForm').addEventListener('submit',async function(e){
+  e.preventDefault();
+  const btn=document.getElementById('bugSubmit');
+  const status=document.getElementById('bugStatus');
+  const type=document.getElementById('bugType').value;
+  const title=(document.getElementById('bugTitle').value||'').trim();
+  status.className='form-status';
+  if(title.length<3){status.className='form-status err';status.textContent='please enter a title (at least 3 characters)';return;}
+  const uid=(()=>{try{return localStorage.getItem('uid')||null;}catch(e){return null;}})();
+  const body={title,userId:uid,type,browser:window._bugBrowser||navigator.userAgent.slice(0,200)};
+  if(type==='bug'){
+    if(!document.getElementById('bugCacheCleared').checked){status.className='form-status err';status.textContent='please confirm you have cleared your cache';return;}
+    if(!document.getElementById('bugSearched').checked){status.className='form-status err';status.textContent='please confirm you have searched existing reports';return;}
+    const cur=(document.getElementById('bugCurrent').value||'').trim();
+    const exp=(document.getElementById('bugExpected').value||'').trim();
+    const steps=(document.getElementById('bugSteps').value||'').trim();
+    if(!cur){status.className='form-status err';status.textContent='please describe the current behavior';return;}
+    if(!exp){status.className='form-status err';status.textContent='please describe the expected behavior';return;}
+    if(!steps){status.className='form-status err';status.textContent='please provide steps to reproduce';return;}
+    const dbg=['logged in','logged out','incognito + logged in','incognito + logged out'].map((l,i)=>l+': '+(document.getElementById('dbg'+i).value||'—')).join(' | ');
+    const env=(document.getElementById('bugEnv').value||'').trim();
+    const misc=(document.getElementById('bugMisc').value||'').trim();
+    let desc='[Bug Report]\n\nDebug: '+dbg+'\n\nCurrent Behavior:\n'+cur+'\n\nExpected Behavior:\n'+exp+'\n\nSteps To Reproduce:\n'+steps+'\n\nEnvironment:\n'+env;
+    if(misc)desc+='\n\nAnything else:\n'+misc;
+    body.desc=desc;
+  }else if(type==='security'){
+    const sd=(document.getElementById('bugSecDesc').value||'').trim();
+    if(!sd){status.className='form-status err';status.textContent='please describe the vulnerability';return;}
+    const ss=(document.getElementById('bugSecSteps').value||'').trim(),si=(document.getElementById('bugSecImpact').value||'').trim();
+    let desc='[Security Report]\n\nVulnerability:\n'+sd;
+    if(ss)desc+='\n\nSteps:\n'+ss;if(si)desc+='\n\nImpact:\n'+si;
+    body.desc=desc;
+  }else if(type==='feature'){
+    const fd=(document.getElementById('bugFeatDesc').value||'').trim();
+    if(!fd){status.className='form-status err';status.textContent='please describe the feature';return;}
+    const uc=(document.getElementById('bugUseCase').value||'').trim();
+    let desc='[Feature Request]\n\nDescription:\n'+fd;
+    if(uc)desc+='\n\nUse Case:\n'+uc;
+    body.desc=desc;
+  }
+  btn.disabled=true;btn.textContent='submitting…';
+  try{
+    const r=await fetch('/api/bugreport',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+    const d=await r.json();
+    if(d.ok){
+      status.className='form-status ok';
+      status.textContent='✓ report submitted — thank you! we will review it shortly.';
+      document.getElementById('bugTitle').value='';
+      ['bugCurrent','bugExpected','bugSteps','bugMisc','bugSecDesc','bugSecSteps','bugSecImpact','bugFeatDesc','bugUseCase'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
+      document.getElementById('bugCacheCleared').checked=false;
+      document.getElementById('bugSearched').checked=false;
+    }else if(d.err==='rate_limited'){
+      status.className='form-status err';status.textContent='too many reports from this device — please wait a few minutes.';
+    }else if(d.err==='bot_detected'){
+      status.className='form-status err';status.textContent='submission blocked. try refreshing the page or contact us by email.';
+    }else{
+      status.className='form-status err';status.textContent='something went wrong — please try again or email us directly.';
+    }
+  }catch(e){
+    status.className='form-status err';status.textContent='network error — please check your connection and try again.';
+  }
+  btn.disabled=false;btn.textContent='submit report →';
+});
+
+loadSupporters();
+loadTopSupporters();
+
+// "view email" — fetches the contact email from /api/contact-email. The email
+// is never embedded in static HTML, and the endpoint only returns it to a
+// signed-in user (X-User-Token verified against stok:<uid>).
+(function(){
+  const btn=document.getElementById('viewEmailBtn');
+  const msg=document.getElementById('contactEmailMsg');
+  if(!btn)return;
+  function getTok(){try{return localStorage.getItem('_utok')||'';}catch(e){return '';}}
+  function getUid(){try{return localStorage.getItem('uid')||'';}catch(e){return '';}}
+  btn.addEventListener('click',async function(){
+    const tok=getTok(),uid=getUid();
+    if(!tok||!uid){
+      msg.style.display='inline';msg.style.color='var(--error)';
+      msg.textContent='sign in on the typing page to view email';
+      return;
+    }
+    btn.disabled=true;btn.textContent='loading…';
+    try{
+      const r=await fetch('/api/contact-email?uid='+encodeURIComponent(uid),{headers:{'X-User-Token':tok},credentials:'omit'});
+      const d=await r.json();
+      if(d.ok&&d.email){
+        const slot=document.getElementById('contactEmailSlot');
+        const safe=esc(d.email);
+        slot.innerHTML='<a href="mailto:'+safe+'" class="contact-val">'+safe+'</a>';
+      }else if(r.status===401){
+        btn.disabled=false;btn.textContent='view email';
+        msg.style.display='inline';msg.style.color='var(--error)';
+        msg.textContent='sign in on the typing page to view email';
+      }else if(r.status===429){
+        btn.disabled=false;btn.textContent='view email';
+        msg.style.display='inline';msg.style.color='var(--error)';
+        msg.textContent='too many requests — try again in a minute';
+      }else{
+        btn.disabled=false;btn.textContent='view email';
+        msg.style.display='inline';msg.style.color='var(--error)';
+        msg.textContent='could not load — try again';
+      }
+    }catch(e){
+      btn.disabled=false;btn.textContent='view email';
+      msg.style.display='inline';msg.style.color='var(--error)';
+      msg.textContent='network error';
+    }
+  });
+})();
+</script>
+</body>
+</html>

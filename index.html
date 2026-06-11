@@ -1,0 +1,278 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#08090c">
+<title>tempo — minimalist typing speed test</title>
+<meta name="description" content="tempo is a fast, minimalist typing speed test. Measure your WPM and accuracy, race friends in real time, climb the leaderboard, and earn badges across multiple languages and modes.">
+<meta name="keywords" content="typing test, typing speed, wpm test, words per minute, typing practice, typing race, monkeytype alternative, typing game">
+<meta name="author" content="precisionworkz">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="googlebot" content="index,follow">
+<link rel="canonical" href="https://tempogames.net/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="tempo">
+<meta property="og:title" content="tempo — minimalist typing speed test">
+<meta property="og:description" content="A fast, minimalist typing speed test. Measure your WPM, race friends, climb the leaderboard.">
+<meta property="og:url" content="https://tempogames.net/">
+<meta property="og:image" content="https://tempogames.net/og.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="tempo — minimalist typing speed test">
+<meta name="twitter:description" content="A fast, minimalist typing speed test. Measure your WPM, race friends, climb the leaderboard.">
+<meta name="twitter:image" content="https://tempogames.net/og.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"tempo","url":"https://tempogames.net/","applicationCategory":"GameApplication","operatingSystem":"Web","browserRequirements":"Requires JavaScript. Modern browser.","description":"A minimalist typing speed test with multiplayer racing, leaderboards, badges, and multiple languages.","author":{"@type":"Organization","name":"precisionworkz","url":"https://precisionworkz.net"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+/* If a custom loading screen is set, hide the default loader's branding before it
+   paints so the user sees ONLY the custom screen. #loader stays as a plain dark cover
+   until main.js builds the custom #loadScreen on top of it. */
+try{var _lt=localStorage.getItem('loadTheme');if(_lt&&_lt!=='default'){var _ls=document.createElement('style');_ls.textContent='#loader .loader-inner{display:none!important}';document.head.appendChild(_ls);}}catch(e){}
+</script>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://accounts.google.com">
+<link rel="dns-prefetch" href="https://accounts.google.com">
+<script type="module">import{initBotId as _b}from'/botid-client.mjs';try{_b({protect:[{path:'/api/register',method:'POST'},{path:'/api/chat',method:'POST'},{path:'/api/appeal',method:'POST'},{path:'/api/bugreport',method:'POST'}]});}catch(e){}window.addEventListener('error',e=>{if(e&&e.filename&&e.filename.indexOf('botid-client')>-1){e.preventDefault();}},true);</script>
+</head>
+<body data-feel="smooth">
+  <noscript>
+    <div style="max-width:640px;margin:48px auto;padding:24px;font-family:sans-serif;color:#eceadf;background:#0c0e13;border:1px solid #ffffff14;border-radius:12px;text-align:center">
+      <h1 style="margin:0 0 12px;font-size:22px">tempo — typing speed test</h1>
+      <p style="margin:0 0 8px;color:#9aa">tempo is a fast, minimalist typing speed test with multiplayer races, leaderboards, and badges across multiple languages.</p>
+      <p style="margin:0;color:#727888">JavaScript is required to play. Please enable it in your browser.</p>
+    </div>
+  </noscript>
+  <a href="#typingArea" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden" onfocus="this.style.cssText='position:fixed;left:8px;top:8px;width:auto;height:auto;background:#08090c;color:#6cd8f0;padding:8px 14px;border:1px solid #6cd8f0;border-radius:8px;z-index:9999;font-family:monospace;font-size:13px'" onblur="this.style.cssText='position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden'">skip to typing</a>
+  <div id="loader"><div class="loader-inner"><div class="loader-logo">tempo<span class="loader-dot">.</span></div><div class="loader-bar"><div class="loader-fill"></div></div></div></div>
+  <div class="aurora"><span class="a1"></span><span class="a2"></span><span class="a3"></span><span class="a4"></span><span class="a5"></span><span class="a6"></span></div>
+  <div class="app">
+    <header>
+      <div class="brand-l"><div class="logo" id="logo">tempo<span class="dot">.</span></div>
+        <div class="best-chip" id="bestChip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>best <b id="headerBest">—</b></div>
+        <div class="live-chip" id="liveChip" title="users active in the last 90 seconds"><span class="live-dot"></span><b id="liveOnline">—</b><span class="live-label">online</span></div></div>
+      <nav class="config" id="config">
+        <div class="cfg-group"><button class="cfg-btn" data-opt="punctuation">@ punct</button><button class="cfg-btn" data-opt="numbers"># num</button></div>
+        <div class="cfg-divider"></div>
+        <div class="cfg-group" id="modes">
+          <button class="cfg-btn on" data-mode="time">⏱ time</button><button class="cfg-btn" data-mode="words">⌶ words</button><button class="cfg-btn" data-mode="quote">❝ quote</button><button class="cfg-btn" data-mode="code">&lt;/&gt; code</button><button class="cfg-btn" data-mode="zen">∞ zen</button><button class="cfg-btn" data-mode="custom">✎ custom</button><button class="cfg-btn cfg-daily" data-mode="daily"><svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align:-1px;margin-right:3px"><rect x="1" y="2.5" width="11" height="9.5" rx="1.5" stroke="currentColor" stroke-width="1.1"/><line x1="1" y1="5.5" x2="12" y2="5.5" stroke="currentColor" stroke-width="1.1"/><line x1="3.5" y1="1" x2="3.5" y2="4" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><line x1="9.5" y1="1" x2="9.5" y2="4" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><path d="M6.8 6.6l-1.3 2.3h1.1l-.7 2.2 2.2-3h-1.1l.9-1.5z" fill="currentColor"/></svg>daily</button>
+        </div>
+        <div class="cfg-divider" id="amtDiv"></div><div class="cfg-group" id="amounts"></div>
+      </nav>
+      <div class="tools">
+        <button class="tool" id="statsBtn" title="stats, leaderboard, badges"><svg class="tool-ic" viewBox="0 0 18 16" fill="currentColor"><rect x="0" y="8" width="4" height="8" rx="1"/><rect x="7" y="4" width="4" height="12" rx="1"/><rect x="14" y="0" width="4" height="16" rx="1"/></svg>stats</button>
+        <button class="tool" id="acctBtn" title="your account"><svg class="tool-ic" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="5.5" r="3.5"/><path d="M1.5 17c0-4.1 3.4-7.5 7.5-7.5s7.5 3.4 7.5 7.5"/></svg>account</button>
+        <button class="tool" id="raceBtn" title="race a friend"><svg class="tool-ic" viewBox="0 0 18 18" fill="currentColor"><path d="M10.5 1L3 11h6l-1.5 6L16 7h-6l1.5-6z"/></svg>race</button>
+        <button class="tool" id="settingsBtn" title="settings"><svg class="tool-ic" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3"/><path d="M9 1v2M9 15v2M1 9h2M15 9h2M3.22 3.22l1.42 1.42M13.36 13.36l1.42 1.42M3.22 14.78l1.42-1.42M13.36 4.64l1.42-1.42"/></svg>settings</button>
+        <button class="tool" id="chatBtn" title="global chat" style="position:relative"><svg class="tool-ic" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 9c0 3.3-3.1 6-7 6-.9 0-1.7-.1-2.5-.4L2 16.5l1.1-3.5A5.8 5.8 0 0 1 2 9C2 5.7 5.1 3 9 3s7 2.7 7 6z"/></svg>chat<span id="chatNotif" style="display:none;position:absolute;top:2px;right:2px;width:7px;height:7px;border-radius:50%;background:var(--accent)"></span></button>
+        <button class="tool" id="soundBtn"><svg class="tool-ic" viewBox="0 0 18 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5.5H5L9 2.5v11L5 10.5H2z"/><path d="M11.5 5.5a3 3 0 0 1 0 5"/><path d="M13.5 3.5a6 6 0 0 1 0 9"/></svg><span id="soundLabel">off</span></button>
+        <button class="tool" id="themeBtn"><span class="theme-btn-dot" id="themeBtnDot"></span> theme</button>
+      </div>
+    </header>
+    <main>
+      <div class="livebar" id="livebar"><span id="liveCount">30</span><span class="lw">wpm <b id="liveWpm">0</b></span></div>
+      <div class="race-bar" id="raceBar">
+        <div class="rb-row"><span class="rb-name you" id="rbYouName">you</span><div class="rb-track"><div class="rb-fill you" id="rbYou"></div></div><span class="rb-wpm" id="rbYouWpm">0</span></div>
+        <div class="rb-row"><span class="rb-name" id="rbGhostName">opponent</span><div class="rb-track"><div class="rb-fill ghost" id="rbGhost"></div></div><span class="rb-wpm" id="rbGhostWpm">0</span></div>
+      </div>
+      <section class="lobby" id="lobby"><div class="lobby-card">
+        <div class="lobby-status" id="lobbyStatus">room ready</div>
+        <div class="lobby-code" id="lobbyCode">----</div>
+        <div class="lobby-sub" id="lobbySub">share this code with a friend</div>
+        <div class="lobby-meta" id="lobbyMeta"></div>
+        <div class="lobby-players" id="lobbyPlayers"></div>
+        <div class="lobby-actions" id="lobbyActions"></div>
+      </div></section>
+      <section class="test-screen" id="testScreen">
+        <div class="typing-wrap"><div class="typing-area" id="typingArea"><div class="words" id="words"></div></div><div class="progress" id="progress"></div></div>
+        <div class="quote-attr" id="quoteAttr"></div>
+        <div class="controls"><button class="restart" id="restartBtn" title="restart (tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button><div class="hint" id="hint">start typing to begin · <kbd>tab</kbd> restart</div><div id="capsWarn" style="display:none">⇪ caps lock is on</div></div>
+        <div class="tap-hint" id="tapHint" role="button" aria-label="tap to start typing">👆 TAP HERE TO TYPE</div>
+        <div class="tutor-finger-hint" id="tutorFingerHint"></div>
+        <div class="kbd-wrap" id="keyboard"></div>
+      </section>
+      <section class="results" id="results">
+        <div class="res-top"><div class="res-figs"><div class="res-headline"><div class="res-label">wpm</div><div class="res-value" id="resWpm">0</div></div>
+          <div class="ring-wrap"><svg viewBox="0 0 118 118" width="118" height="118"><circle class="ring-bg" cx="59" cy="59" r="50"/><circle class="ring-fg" id="ringFg" cx="59" cy="59" r="50"/></svg><div class="ring-label"><b id="resAcc">0%</b><span>ACCURACY</span></div></div></div>
+          <div class="res-graph"><svg id="graph" viewBox="0 0 700 172" preserveAspectRatio="none"></svg></div></div>
+        <div id="pbWrap"></div>
+        <div class="res-grid" id="resGrid"></div>
+        <div class="res-lower"><div class="heatmap"><div class="hm-title">key accuracy</div><div class="kbd-rows" id="heatmap"></div></div><div class="spark"><div class="sp-title">recent runs</div><div id="sparkBox"></div></div></div>
+        <div class="res-actions">
+          <button class="btn primary" id="nextBtn">next test <kbd>tab</kbd></button>
+          <button class="btn" id="repeatBtn">repeat <kbd>↵</kbd></button>
+          <button class="btn" id="replayBtn">▸ replay</button>
+          <button class="btn" id="detailsBtn"><svg width="11" height="10" viewBox="0 0 11 10" fill="currentColor" style="vertical-align:middle;margin-right:3px;margin-bottom:1px"><rect x="0" y="4.5" width="2.2" height="5.5" rx="0.4"/><rect x="2.9" y="2" width="2.2" height="8" rx="0.4"/><rect x="5.8" y="3.2" width="2.2" height="6.8" rx="0.4"/><rect x="8.7" y="0.5" width="2.2" height="9.5" rx="0.4"/></svg>details</button>
+          <button class="btn" id="raceShareBtn">⚔ race a friend</button>
+          <button class="btn" id="exitRaceBtn" style="display:none">exit</button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="f-hints"><span><kbd>tab</kbd> restart</span><span><kbd>esc</kbd> reset</span><span><kbd>↵</kbd> finish zen / repeat</span></div>
+      <div class="f-box">
+        <span class="f-brand">managed &amp; created by <a href="https://precisionworkz.net" target="_blank" rel="noopener noreferrer" class="brand-link">precisionworkz.net</a></span><span class="f-sep">·</span><a href="/privacy" class="brand-link">privacy policy</a><span class="f-sep">·</span><a href="/tos" class="brand-link">terms of service</a><span class="f-sep">·</span><a href="/privacy#tracking" class="brand-link">what we track</a><span class="f-sep">·</span><a href="/about" class="brand-link">about</a>
+      </div>
+    </footer>
+  </div>
+  <div class="popover" id="soundPop"><div class="pop-title">sound</div><div class="sound-list" id="soundList"></div></div>
+  <div class="popover set-pop" id="settingsPop"></div>
+  <div class="popover" id="themePop"><div class="pop-title">dark</div><div class="theme-grid" id="themeGridDark"></div><div class="pop-title mt">light</div><div class="theme-grid" id="themeGridLight"></div><div class="pop-title mt">exclusive ✦</div><div class="theme-grid" id="themeGridExcl"></div><div id="customSection"></div><button class="create-theme" id="createThemeBtn">+ create your own</button></div>
+  <div class="focus-overlay" id="focusOverlay">click or press any key to refocus</div>
+  <div class="countdown" id="countdown"><div class="cd-num" id="cdNum">3</div></div>
+  <div class="modal-bg" id="customModal"><div class="modal"><h3>custom text</h3><textarea id="customInput" placeholder="paste or type any passage to practice..."></textarea><div class="modal-actions"><button class="btn" id="customCancel">cancel</button><button class="btn primary" id="customStart">start →</button></div></div></div>
+  <div class="modal-bg" id="statsModal"><div class="modal wide"><div class="modal-head"><h3 id="statsTitle">your progress</h3><button class="x-btn" id="statsX">✕</button></div>
+    <div class="tabs"><button data-tab="progress" class="on">progress</button><button data-tab="leaderboard">leaderboard</button><button data-tab="daily">daily</button><button data-tab="badges">badges</button></div>
+    <div id="tabProgress"><div class="hist-stats" id="histStats"></div><div class="hist-graph"><svg id="histGraph" viewBox="0 0 720 180" preserveAspectRatio="none"></svg></div><div class="modal-actions"><button class="btn sm" id="histClear">clear history</button><button class="btn sm" id="histExport">export JSON</button></div></div>
+    <div id="tabLeaderboard" hidden></div><div id="tabDaily" hidden></div><div id="tabBadges" hidden></div>
+  </div></div>
+  <div class="modal-bg" id="detailsModal"><div class="modal"><div class="modal-head"><h3>run details</h3><button class="x-btn" id="detailsX">✕</button></div><h4>accuracy by finger</h4><div id="fingerStats"></div><h4>accuracy by sentence</h4><div id="sentStats"></div></div></div>
+  <div class="modal-bg" id="themeModal"><div class="modal"><h3>create a /bt</h3>
+    <div class="tc-row"><label for="tcName">name</label><input type="text" id="tcName" placeholder="my theme" maxlength="14"></div>
+    <div class="tc-row"><label for="tcAccent">accent</label><input type="color" id="tcAccent" value="#6cd8f0"></div>
+    <div class="tc-row"><label for="tcBg">base</label><input type="color" id="tcBg" value="#0a0b10"><div class="seg" id="tcMode"><button data-m="dark" class="on">dark</button><button data-m="light">light</button></div></div>
+    <div class="tc-preview" id="tcPreview">tempo.</div>
+    <div class="modal-actions"><button class="btn" id="tcCancel">cancel</button><button class="btn primary" id="tcSave">save theme</button></div></div></div>
+  <div class="modal-bg" id="raceModal"><div class="modal"><div class="modal-head"><h3>race a friend</h3><button class="x-btn" id="raceX">✕</button></div>
+    <h4>create a room</h4>
+    <div class="race-opt-label">text type</div>
+    <div class="type-pick" id="typePick"><button data-rt="words25" class="on">25 words</button><button data-rt="words50">50 words</button><button data-rt="words100">100 words</button><button data-rt="quote">quote</button><button data-rt="code">code</button><button data-rt="numbers">numbers</button></div>
+    <div class="race-opt-label">fun box <span class="prem-lock">⭐</span></div>
+    <div class="seg" id="raceFunboxSeg"></div>
+    <div class="race-options-grid">
+      <div class="race-opt-col">
+        <div class="race-opt-label">max players</div>
+        <input type="number" id="raceMaxP" min="2" max="8" value="2" style="width:72px;text-align:center">
+      </div>
+      <div class="race-opt-col">
+        <div class="race-opt-label">countdown</div>
+        <div class="seg" id="raceCountdownSeg"><button data-cd="3" class="on">3s</button><button data-cd="5">5s</button><button data-cd="10">10s</button></div>
+      </div>
+      <div class="race-opt-col">
+        <div class="race-opt-label">private room</div>
+        <div class="switch" id="racePrivateSwitch"></div>
+      </div>
+      <div class="race-opt-col" id="racePremiumCol" style="display:none">
+        <div class="race-opt-label">premium only <span class="prem-lock">⭐</span></div>
+        <div class="switch" id="racePremiumSwitch"></div>
+      </div>
+    </div>
+    <div id="racePassWrap" style="display:none;margin-top:8px"><input type="text" id="racePassInput" maxlength="24" placeholder="set room password (optional)" style="width:200px"></div>
+    <button class="btn primary sm" id="makeRoom" style="margin-top:14px">create &amp; open lobby →</button>
+    <h4>join a room</h4><div class="join-row"><input type="text" id="joinCode" maxlength="40" placeholder="enter code"><button class="btn primary" id="joinBtn">join</button></div>
+    <div id="joinPassWrap" style="display:none;margin-top:6px"><input type="text" id="joinPassInput" maxlength="24" placeholder="room password"></div>
+    <h4>public races <span id="raceBrowserLive" class="pr-live">●</span></h4>
+    <div id="raceBrowserList" class="race-browser"><div class="pr-empty">looking for open rooms…</div></div>
+    <p id="raceNote" style="margin-top:14px"></p></div></div>
+  <div class="replay-bg" id="replayModal"><div class="replay"><div class="replay-top"><span class="rp-tag">replay</span><div class="rp-speed"><button data-sp="0.75">0.75×</button><button data-sp="1" class="on">1×</button><button data-sp="2">2×</button></div><button class="rp-close" id="replayClose">✕</button></div><div class="replay-area"><div class="words" id="replayWords"></div></div><div class="rp-progress"><div id="rpBar"></div></div></div></div>
+  <div class="modal-bg" id="accountModal"><div class="modal">
+    <div class="modal-head"><h3>account</h3><button class="x-btn" id="acctX">✕</button></div>
+    <div class="tabs acct-tabs">
+      <button data-acct-tab="profile" class="on">profile</button>
+      <button data-acct-tab="friends">friends</button>
+      <button data-acct-tab="sync">sync</button>
+      <button data-acct-tab="recovery">recovery</button>
+    </div>
+    <div id="acctTabProfile" class="acct-body">
+      <div class="acct-name-row">
+        <label for="acctName">display name</label>
+        <div class="acct-name-wrap"><img id="acctGooglePic" class="acct-avatar" style="display:none" alt="profile"><input type="text" id="acctName" maxlength="16" placeholder="your name"><button class="btn primary sm" id="acctSave">save</button></div>
+      </div>
+      <div id="googleSignInDiv" style="margin:6px 0 2px"></div>
+      <div class="acct-stats-grid" id="acctStats"></div>
+      <div class="acct-section">
+        <h4>wpm trend · last 20 tests</h4>
+        <div class="acct-wpm-spark" id="acctWpmSpark"></div>
+      </div>
+      <div class="acct-section">
+        <h4>languages practiced</h4>
+        <div class="acct-langs" id="acctLangs"></div>
+      </div>
+      <div id="acctCheatSection"></div>
+      <div id="acctGoogleSync"></div>
+      <div class="acct-foot" id="acctId"></div>
+    </div>
+    <div id="acctTabFriends" class="acct-body" hidden>
+      <p style="font-size:12px;color:var(--sub2);margin-bottom:14px">Send friend requests by username or id, or save players using ☆ on the leaderboard.</p>
+      <div id="friendList"></div>
+    </div>
+    <div id="acctTabSync" class="acct-body" hidden>
+      <p style="font-size:13px;color:var(--sub2);margin-bottom:16px">Export your full stats and history as a JSON file, then import it on another device.</p>
+      <div class="modal-actions" style="justify-content:flex-start;gap:10px;flex-wrap:wrap">
+        <button class="btn primary sm" id="acctExport">export data</button>
+        <button class="btn sm" id="acctImportBtn">import data</button>
+        <input type="file" id="acctImportFile" accept=".json" style="display:none">
+      </div>
+      <div id="acctSyncNote" style="margin-top:14px;font-size:12px;color:var(--sub2)"></div>
+      <div id="acctDanger" style="margin-top:24px;padding-top:16px;border-top:1px solid var(--panel-line)">
+        <div style="font-size:11px;color:#ff6b6b;text-transform:uppercase;letter-spacing:.08em;font-weight:700;margin-bottom:6px">danger zone</div>
+        <p style="font-size:12px;color:var(--sub2);margin-bottom:10px;line-height:1.6">Permanently delete your account and all data — stats, badges, leaderboard placement and your Google link. This cannot be undone.</p>
+        <button class="btn sm" id="acctDeleteBtn" style="color:#ff6b6b;border-color:rgba(255,107,107,.4)">delete account</button>
+        <div id="acctDeleteConfirm" style="display:none;margin-top:12px"></div>
+      </div>
+    </div>
+    <div id="acctTabRecovery" class="acct-body" hidden>
+      <p style="font-size:13px;color:var(--sub2);margin-bottom:16px">Generate a recovery code to restore your account on a new device. Store it somewhere safe — it is only shown once.</p>
+      <div id="acctRecoveryWrap"></div>
+    </div>
+  </div></div>
+  <div class="chat-panel" id="chatPanel">
+    <div class="chat-head">
+      <div class="chat-tabs">
+        <button class="chat-tab on" id="chatTabGlobal">global</button>
+        <button class="chat-tab" id="chatTabDms">dms<span id="dmBadge" class="dm-badge" style="display:none"></span></button>
+        <button class="chat-tab" id="chatTabFriends">friends</button>
+        <button class="chat-tab chat-tab-devs" id="chatTabDevsRoom" style="display:none;color:#00ffc8;border-color:rgba(0,255,200,.35)">👾 devs</button>
+      </div>
+      <button class="x-btn" id="chatClose">✕</button>
+    </div>
+    <div class="chat-pane" id="chatPaneGlobal">
+      <div class="chat-msgs" id="chatMsgs"><div class="chat-empty">loading…</div></div>
+      <div class="chat-input-row">
+        <input type="text" id="chatInput" placeholder="say something…" maxlength="20" autocomplete="off">
+        <button id="chatSend">send</button>
+      </div>
+    </div>
+    <div class="chat-pane" id="chatPaneDms" style="display:none">
+      <div class="dm-convo-view" id="dmConvoView" style="display:none">
+        <div class="dm-convo-head">
+          <button class="dm-back" id="dmBack">← back</button>
+          <span class="dm-convo-title" id="dmConvoName"></span>
+        </div>
+        <div class="dm-msgs" id="dmMsgs"></div>
+        <div class="chat-input-row">
+          <input type="text" id="dmInput" placeholder="message…" maxlength="200" autocomplete="off">
+          <button id="dmSend">send</button>
+        </div>
+      </div>
+      <div class="dm-inbox" id="dmInbox">
+        <div class="dm-section-label">requests</div>
+        <div id="dmRequests"><div class="chat-empty">no pending requests</div></div>
+        <div class="dm-section-label">conversations</div>
+        <div id="dmConvos"><div class="chat-empty">no conversations yet</div></div>
+      </div>
+    </div>
+    <div class="chat-pane" id="chatPaneFriends" style="display:none">
+      <div class="chat-friends-list" id="chatFriendsList"><div class="chat-empty">loading…</div></div>
+    </div>
+    <div class="chat-pane" id="chatPaneDevsRoom" style="display:none">
+      <div class="chat-msgs" id="devChatMsgs"><div class="chat-empty">dev chat — visible only to other devs</div></div>
+      <div class="chat-input-row">
+        <input type="text" id="devChatInput" placeholder="dev-only message…" maxlength="200" autocomplete="off">
+        <button id="devChatSend">send</button>
+      </div>
+    </div>
+  </div>
+  <input id="mobileInput" type="text" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" tabindex="-1" aria-hidden="true">
+  <div class="toast" id="toast"></div>
+  <canvas id="confetti"></canvas>
+  <script src="main.js"></script>
+</body>
+</html>
